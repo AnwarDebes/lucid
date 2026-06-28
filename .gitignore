@@ -1,0 +1,26 @@
+# Secrets: NEVER commit the API key
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# large raw traces (kept locally; summaries are committed under results/)
+results/traces/*.jsonl
+
+# LaTeX intermediates
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.log
+
+# OS
+.DS_Store
+Thumbs.db

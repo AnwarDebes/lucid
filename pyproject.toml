@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lucidkit"
+version = "1.0.0"
+description = "LUCID: a legible, safety-shielded, self-contained agent for the ARC-AGI-3 interactive reasoning benchmark."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anwar Debes", email = "148064413+AnwarDebes@users.noreply.github.com" }]
+keywords = ["arc-agi", "arc-agi-3", "interactive-reasoning", "agi", "interpretability",
+            "safe-exploration", "world-models", "agent-safety", "curiosity"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+]
+dependencies = ["numpy>=1.21", "requests>=2.28"]
+
+[project.optional-dependencies]
+experiments = ["matplotlib>=3.5"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["lucidkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
