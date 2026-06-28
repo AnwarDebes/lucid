@@ -1,0 +1,2824 @@
+{
+  "lucid": {
+    "agent": "lucid",
+    "n_games": 25,
+    "total_RHAE_public": 0.0005,
+    "total_RHAE_public_pct": 0.05,
+    "server_score_mean_pct": 0.0832,
+    "games_with_any_level": 2,
+    "total_levels_completed": 2,
+    "games_won": 0,
+    "total_game_overs": 89,
+    "per_game": [
+      {
+        "title": "LP85",
+        "game_id": "lp85-305b61c3",
+        "env_score": 0.0119,
+        "server_score": 1.1875410913872453,
+        "max_levels": 1,
+        "win_levels": 8,
+        "actions_used": 300,
+        "game_overs": 0,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 17,
+            "ai_actions": 26,
+            "score": 0.4275
+          },
+          {
+            "level": 2,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 16,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 60,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 159,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "VC33",
+        "game_id": "vc33-5430563c",
+        "env_score": 0.0004,
+        "server_score": 0.8928571428571429,
+        "max_levels": 1,
+        "win_levels": 7,
+        "actions_used": 300,
+        "game_overs": 5,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 7,
+            "ai_actions": 64,
+            "score": 0.012
+          },
+          {
+            "level": 2,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 44,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 61,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 131,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 34,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 152,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "AR25",
+        "game_id": "ar25-0c556536",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 285,
+        "game_overs": 4,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 50,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 75,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 37,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 89,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 159,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 233,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 73,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "BP35",
+        "game_id": "bp35-0a0ad940",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 249,
+        "game_overs": 11,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 21,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 48,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 44,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 87,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 131,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 163,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "CD82",
+        "game_id": "cd82-fb555c5d",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 55,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 8,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 21,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "CN04",
+        "game_id": "cn04-2fe56bfb",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 29,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 85,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 300,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 208,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 113,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "DC22",
+        "game_id": "dc22-fdcac232",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 59,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 102,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 67,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 98,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 324,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 578,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "FT09",
+        "game_id": "ft09-0d8bbf25",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 285,
+        "game_overs": 4,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 43,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 12,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 65,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 37,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "G50T",
+        "game_id": "g50t-5849a774",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 296,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 78,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 175,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 179,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 230,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 67,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "KA59",
+        "game_id": "ka59-38d34dbb",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 109,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 132,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 326,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "LF52",
+        "game_id": "lf52-271a04aa",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 10,
+        "actions_used": 253,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 81,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 60,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 205,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 148,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 244,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 109,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 164,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 10,
+            "human": 225,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "LS20",
+        "game_id": "ls20-9607627b",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 123,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 73,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 84,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 192,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 186,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "M0R0",
+        "game_id": "m0r0-492f87ba",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 30,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 111,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 203,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 500,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 237,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "R11L",
+        "game_id": "r11l-495a7899",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 4,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 52,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 49,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "RE86",
+        "game_id": "re86-8af5384d",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 108,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 189,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 139,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 424,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 241,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "S5I5",
+        "game_id": "s5i5-18d95033",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 300,
+        "game_overs": 5,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 20,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 89,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 106,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 162,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 83,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SB26",
+        "game_id": "sb26-7fbdac44",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 300,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 19,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SC25",
+        "game_id": "sc25-635fd71a",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 4,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 36,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 6,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 83,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 143,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 50,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SK48",
+        "game_id": "sk48-d8078629",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 300,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 61,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 177,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 101,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 103,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 230,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 181,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 125,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 92,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SP80",
+        "game_id": "sp80-589a99af",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 10,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 39,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 25,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 148,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 152,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SU15",
+        "game_id": "su15-1944f8ab",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 300,
+        "game_overs": 9,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 115,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 36,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 8,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TN36",
+        "game_id": "tn36-ef4dde99",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 300,
+        "game_overs": 4,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 72,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 30,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 55,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 62,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TR87",
+        "game_id": "tr87-cd924810",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 300,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 45,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 146,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TU93",
+        "game_id": "tu93-0768757b",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 300,
+        "game_overs": 5,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 19,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 16,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 34,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 123,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 80,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 14,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 111,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "WA30",
+        "game_id": "wa30-ee6fef47",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 300,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 119,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 183,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 98,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 368,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 68,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 79,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 442,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 415,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "random": {
+    "agent": "random",
+    "n_games": 25,
+    "total_RHAE_public": 0.0009,
+    "total_RHAE_public_pct": 0.09,
+    "server_score_mean_pct": 0.0946,
+    "games_with_any_level": 1,
+    "total_levels_completed": 1,
+    "games_won": 0,
+    "total_game_overs": 53,
+    "per_game": [
+      {
+        "title": "FT09",
+        "game_id": "ft09-0d8bbf25",
+        "env_score": 0.0237,
+        "server_score": 2.3662353949911057,
+        "max_levels": 1,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 0,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 43,
+            "ai_actions": 61,
+            "score": 0.4969
+          },
+          {
+            "level": 2,
+            "human": 12,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 65,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 37,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "AR25",
+        "game_id": "ar25-0c556536",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 200,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 50,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 75,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 37,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 89,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 159,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 233,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 73,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "BP35",
+        "game_id": "bp35-0a0ad940",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 200,
+        "game_overs": 6,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 21,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 48,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 44,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 87,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 131,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 163,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "CD82",
+        "game_id": "cd82-fb555c5d",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 55,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 8,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 21,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "CN04",
+        "game_id": "cn04-2fe56bfb",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 2,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 29,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 85,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 300,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 208,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 113,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "DC22",
+        "game_id": "dc22-fdcac232",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 59,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 102,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 67,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 98,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 324,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 578,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "G50T",
+        "game_id": "g50t-5849a774",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 78,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 175,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 179,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 230,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 67,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "KA59",
+        "game_id": "ka59-38d34dbb",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 109,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 132,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 326,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "LF52",
+        "game_id": "lf52-271a04aa",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 10,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 81,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 60,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 205,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 148,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 244,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 109,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 164,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 10,
+            "human": 225,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "LP85",
+        "game_id": "lp85-305b61c3",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 200,
+        "game_overs": 0,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 17,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 16,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 60,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 159,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "LS20",
+        "game_id": "ls20-9607627b",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 123,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 73,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 84,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 192,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 186,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "M0R0",
+        "game_id": "m0r0-492f87ba",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 30,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 111,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 203,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 500,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 237,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "R11L",
+        "game_id": "r11l-495a7899",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 33,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 51,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 52,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 49,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "RE86",
+        "game_id": "re86-8af5384d",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 108,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 189,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 139,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 424,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 241,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "S5I5",
+        "game_id": "s5i5-18d95033",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 20,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 89,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 106,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 162,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 38,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 86,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 83,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SB26",
+        "game_id": "sb26-7fbdac44",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 199,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 28,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 19,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SC25",
+        "game_id": "sc25-635fd71a",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 36,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 6,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 83,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 143,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 50,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SK48",
+        "game_id": "sk48-d8078629",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 8,
+        "actions_used": 200,
+        "game_overs": 0,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 61,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 177,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 101,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 103,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 230,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 181,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 125,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 92,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SP80",
+        "game_id": "sp80-589a99af",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 8,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 39,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 25,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 148,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 96,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 152,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "SU15",
+        "game_id": "su15-1944f8ab",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 200,
+        "game_overs": 5,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 22,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 115,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 36,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 31,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 8,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 41,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TN36",
+        "game_id": "tn36-ef4dde99",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 32,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 72,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 26,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 30,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 55,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 62,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TR87",
+        "game_id": "tr87-cd924810",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 6,
+        "actions_used": 200,
+        "game_overs": 1,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 54,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 58,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 40,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 45,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 146,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "TU93",
+        "game_id": "tu93-0768757b",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 19,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 16,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 34,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 42,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 123,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 80,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 14,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 23,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 111,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "VC33",
+        "game_id": "vc33-5430563c",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 7,
+        "actions_used": 200,
+        "game_overs": 3,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 7,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 18,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 44,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 61,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 131,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 34,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 152,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "title": "WA30",
+        "game_id": "wa30-ee6fef47",
+        "env_score": 0.0,
+        "server_score": 0.0,
+        "max_levels": 0,
+        "win_levels": 9,
+        "actions_used": 200,
+        "game_overs": 0,
+        "per_level": [
+          {
+            "level": 1,
+            "human": 71,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 2,
+            "human": 119,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 3,
+            "human": 183,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 4,
+            "human": 98,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 5,
+            "human": 368,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 6,
+            "human": 68,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 7,
+            "human": 79,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 8,
+            "human": 442,
+            "ai_actions": null,
+            "score": 0.0
+          },
+          {
+            "level": 9,
+            "human": 415,
+            "ai_actions": null,
+            "score": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}
