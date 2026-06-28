@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="LUCID: a glass-box, safety-shielded agent for ARC-AGI-3. Legible, Uncertainty-aware, Curiosity-driven, Interpretable, Defensive.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#05131b"/>
+      <stop offset="0.55" stop-color="#082530"/>
+      <stop offset="1" stop-color="#0a323a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8feff" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="#7fdbff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#0a323a" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#f4fdff"/>
+      <stop offset="1" stop-color="#cdeefb"/>
+    </linearGradient>
+    <pattern id="board" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 H0 V30" fill="none" stroke="#5eead4" stroke-width="0.6" opacity="0.05"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#board)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+
+  <!-- ===================== wordmark + copy (left) ===================== -->
+  <text x="70" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="106" font-weight="800" fill="url(#ink)" letter-spacing="5">LUCID</text>
+
+  <!-- the ARC-AGI 16-colour spectrum, as the wordmark's signature underline -->
+  <g>
+    <rect x="76" y="170" width="14" height="7" rx="1.5" fill="#0074D9"/>
+    <rect x="94" y="170" width="14" height="7" rx="1.5" fill="#2dd4bf"/>
+    <rect x="112" y="170" width="14" height="7" rx="1.5" fill="#7FDBFF"/>
+    <rect x="130" y="170" width="14" height="7" rx="1.5" fill="#2ECC40"/>
+    <rect x="148" y="170" width="14" height="7" rx="1.5" fill="#01FF70"/>
+    <rect x="166" y="170" width="14" height="7" rx="1.5" fill="#FFDC00"/>
+    <rect x="184" y="170" width="14" height="7" rx="1.5" fill="#FFB700"/>
+    <rect x="202" y="170" width="14" height="7" rx="1.5" fill="#FF851B"/>
+    <rect x="220" y="170" width="14" height="7" rx="1.5" fill="#FF4136"/>
+    <rect x="238" y="170" width="14" height="7" rx="1.5" fill="#FF70A6"/>
+    <rect x="256" y="170" width="14" height="7" rx="1.5" fill="#F012BE"/>
+    <rect x="274" y="170" width="14" height="7" rx="1.5" fill="#B10DC9"/>
+    <rect x="292" y="170" width="14" height="7" rx="1.5" fill="#845EC2"/>
+    <rect x="310" y="170" width="14" height="7" rx="1.5" fill="#5D8BF4"/>
+    <rect x="328" y="170" width="14" height="7" rx="1.5" fill="#3DDC97"/>
+    <rect x="346" y="170" width="14" height="7" rx="1.5" fill="#AAB7B8"/>
+  </g>
+
+  <text x="78" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="600" fill="#cdeaf2" letter-spacing="0.2">A glass-box, safety-shielded agent for ARC-AGI-3</text>
+
+  <!-- the acronym, with each initial lit in a spectrum colour -->
+  <text x="78" y="247" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="16.5" font-weight="500" fill="#7fa6b3">
+    <tspan fill="#7FDBFF" font-weight="700">L</tspan><tspan>egible</tspan>
+    <tspan fill="#3a5563">  ·  </tspan><tspan fill="#2ECC40" font-weight="700">U</tspan><tspan>ncertainty-aware</tspan>
+    <tspan fill="#3a5563">  ·  </tspan><tspan fill="#FFDC00" font-weight="700">C</tspan><tspan>uriosity-driven</tspan>
+    <tspan fill="#3a5563">  ·  </tspan><tspan fill="#FF851B" font-weight="700">I</tspan><tspan>nterpretable</tspan>
+    <tspan fill="#3a5563">  ·  </tspan><tspan fill="#F012BE" font-weight="700">D</tspan><tspan>efensive</tspan>
+  </text>
+
+  <text x="78" y="283" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="14" font-weight="400" fill="#5f8794">self-contained<tspan fill="#33505c">  /  </tspan>CPU-only, no hosted LLM<tspan fill="#33505c">  /  </tspan>human-readable world model<tspan fill="#33505c">  /  </tspan>honest, live-API evaluation</text>
+
+  <!-- ===================== the glass box (right): see inside the agent ===================== -->
+  <!-- incoming "opaque world" beam, entering the box from the left -->
+  <line x1="744" y1="180" x2="792" y2="180" stroke="#9fb2bb" stroke-width="2" opacity="0.5"/>
+  <circle cx="744" cy="180" r="3.5" fill="#9fb2bb" opacity="0.6"/>
+
+  <!-- glass panel -->
+  <rect x="792" y="70" width="300" height="220" rx="22" fill="url(#glass)"
+        stroke="#5eead4" stroke-width="1.4" opacity="0.95"/>
+  <rect x="792.8" y="70.8" width="298.4" height="60" rx="21" fill="#ffffff" opacity="0.04"/>
+  <text x="808" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif"
+        font-size="11" font-weight="600" fill="#6ee7d6" opacity="0.85" letter-spacing="1.8">GLASS BOX</text>
+
+  <!-- inner ARC grid (7 x 5 cells of 34px from (823,95)) -->
+  <g opacity="0.85">
+    <!-- grid lines -->
+    <g stroke="#5eead4" stroke-width="0.7" opacity="0.18">
+      <line x1="823" y1="95" x2="823" y2="265"/><line x1="857" y1="95" x2="857" y2="265"/>
+      <line x1="891" y1="95" x2="891" y2="265"/><line x1="925" y1="95" x2="925" y2="265"/>
+      <line x1="959" y1="95" x2="959" y2="265"/><line x1="993" y1="95" x2="993" y2="265"/>
+      <line x1="1027" y1="95" x2="1027" y2="265"/><line x1="1061" y1="95" x2="1061" y2="265"/>
+      <line x1="823" y1="95" x2="1061" y2="95"/><line x1="823" y1="129" x2="1061" y2="129"/>
+      <line x1="823" y1="163" x2="1061" y2="163"/><line x1="823" y1="197" x2="1061" y2="197"/>
+      <line x1="823" y1="231" x2="1061" y2="231"/><line x1="823" y1="265" x2="1061" y2="265"/>
+    </g>
+    <!-- a few coloured "objects" perceived on the board -->
+    <rect x="826" y="98" width="28" height="28" rx="4" fill="#7FDBFF" opacity="0.85"/>
+    <rect x="996" y="98" width="28" height="28" rx="4" fill="#FFDC00" opacity="0.85"/>
+    <rect x="894" y="234" width="28" height="28" rx="4" fill="#2ECC40" opacity="0.8"/>
+    <rect x="1030" y="132" width="28" height="28" rx="4" fill="#FF851B" opacity="0.8"/>
+  </g>
+
+  <!-- learned fatal cell: known to cause GAME_OVER, the shield routes around it -->
+  <rect x="928" y="200" width="28" height="28" rx="4" fill="#FF4136" opacity="0.16"/>
+  <rect x="926.5" y="198.5" width="31" height="31" rx="5.5" fill="none" stroke="#FF4136"
+        stroke-width="1.5" stroke-dasharray="2 4" opacity="0.8"/>
+  <g stroke="#ff6b61" stroke-width="2.4" stroke-linecap="round" opacity="0.95">
+    <line x1="935" y1="207" x2="949" y2="221"/><line x1="949" y1="207" x2="935" y2="221"/>
+  </g>
+
+  <!-- the BFS plan: avatar -> goal, stepping around the fatal cell -->
+  <g fill="#67e8f9">
+    <circle cx="908" cy="146" r="3"/><circle cx="942" cy="146" r="3"/>
+    <circle cx="976" cy="146" r="3"/><circle cx="1010" cy="146" r="3"/>
+    <circle cx="1010" cy="180" r="3"/><circle cx="1010" cy="214" r="3"/>
+  </g>
+
+  <!-- avatar (the controllable object the agent has identified) -->
+  <rect x="861" y="133" width="26" height="26" rx="6" fill="#22d3ee" filter="url(#soft)" opacity="0.55"/>
+  <rect x="862" y="134" width="24" height="24" rx="6" fill="#67e8f9"/>
+  <rect x="862" y="134" width="24" height="24" rx="6" fill="none" stroke="#ecfeff" stroke-width="1.2" opacity="0.8"/>
+
+  <!-- goal -->
+  <circle cx="1044" cy="214" r="12" fill="none" stroke="#5eead4" stroke-width="2.4"/>
+  <circle cx="1044" cy="214" r="4.5" fill="#5eead4"/>
+
+  <!-- the safety shield + certificate of avoidance -->
+  <g transform="translate(1058,250)">
+    <path d="M0 -13 L11 -8 V2 C11 9 6 13 0 16 C-6 13 -11 9 -11 2 V-8 Z"
+          fill="#0a323a" stroke="#34d399" stroke-width="2"/>
+    <path d="M-5 1 L-1 5 L6 -4" fill="none" stroke="#6ee7b7" stroke-width="2.4"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- refracted "legible" light leaving the box as the readable spectrum -->
+  <g opacity="0.7">
+    <line x1="1092" y1="150" x2="1126" y2="120" stroke="#7FDBFF" stroke-width="1.4"/>
+    <line x1="1092" y1="170" x2="1126" y2="160" stroke="#2ECC40" stroke-width="1.4"/>
+    <line x1="1092" y1="190" x2="1126" y2="200" stroke="#FFDC00" stroke-width="1.4"/>
+    <line x1="1092" y1="210" x2="1126" y2="240" stroke="#FF851B" stroke-width="1.4"/>
+  </g>
+  <g>
+    <rect x="1128" y="92"  width="9" height="36" rx="2" fill="#7FDBFF"/>
+    <rect x="1128" y="128" width="9" height="36" rx="2" fill="#2ECC40"/>
+    <rect x="1128" y="164" width="9" height="36" rx="2" fill="#FFDC00"/>
+    <rect x="1128" y="200" width="9" height="36" rx="2" fill="#FF851B"/>
+    <rect x="1128" y="236" width="9" height="36" rx="2" fill="#F012BE"/>
+  </g>
+</svg>
