@@ -1,0 +1,34 @@
+\paragraph{Protocol.} I run LUCID and a random baseline on all \nGames{} public games through the live ARC-AGI-3 API, with an action budget of \budget{} per game and automatic retry on \texttt{GAME\_OVER} (retained memory). Every number below is read from the server's frames and scorecard; nothing is simulated. RHAE is computed per the official methodology~\citep{arcagi3methodology} on the public set.
+\paragraph{Headline.} On all \nGames{} public games, LUCID completes \levelsTotal{} levels for a public-set RHAE of \textbf{\rhae{}\%} (my independent re-computation: \myRhae{}\%). This sits in the same sub-$1\%$ regime as every frontier model (best Gemini~3.1~Pro \frontierBest{}\%) and as the random baseline (\rndRhae{}\%, \rndLevels{} level). \textbf{I state the result plainly: LUCID does not beat the frontier, and does not beat random.} ARC-AGI-3 is hard enough that a from-scratch, single-session structured agent performs at this floor. What LUCID offers that those baselines do not is \emph{transparency} and \emph{safety}, quantified below (Table~\ref{tab:pergame}).
+\begin{table}[t]\centering\small
+\caption{Games where LUCID completed a level (public set, live API). RHAE is the server's environment score; ``states'' is distinct states explored. The random baseline also clears one level (\texttt{FT09}, \rndRhae{}\%, more efficiently than either LUCID completion), so the two are statistically indistinguishable on score.}
+\label{tab:pergame}
+\begin{tabular}{lccccc}
+\toprule
+Game & RHAE\,(\%) & levels & actions & GAME\_OVERs & states \\
+\midrule
+LP85 & 1.19 & 1/8 & 300 & 0 & 6 \\
+VC33 & 0.89 & 1/7 & 300 & 5 & 7 \\
+\bottomrule\end{tabular}\end{table}
+\paragraph{Exploration, and an honest comparison to random.} Count-based curiosity gives LUCID broad, systematic coverage of \covLucid{} distinct states across the suite, up to \covMax{} on a single game. I do not over-read its two completions: the random baseline (run at a \emph{smaller} $200$-action budget) also clears a tutorial level, and on \texttt{FT09} does so more action-efficiently than either LUCID completion. The honest finding is that breadth of structured exploration did not, in this scope, convert into a score advantage on a benchmark engineered to resist exactly that (Figure~\ref{fig:levels}).
+\paragraph{Safety.} The shield's guarantee (Proposition~\ref{prop:safe}) is that the exact state-action that caused a \texttt{GAME\_OVER} is never re-issued. Empirically, of \deathsLucid{} failures across the suite, \distinctFatal{} were at \emph{distinct} fatal signatures; the \deathsRepeat{} residual repeats are signature aliasing (the same hazard under a drifted state hash), which I report rather than hide. A shielded explorer is not expected to die \emph{less} than a passive agent (it deliberately probes more), but it should not die the same way twice, and it largely does not.
+\begin{figure}[t]\centering\includegraphics[width=0.78\linewidth]{figures/rhae.pdf}
+\caption{The games LUCID completed, by server RHAE; the dashed line is the best frontier model (\frontierBest{}\%). Two completions, both in the sub-$1\%$ regime.}\label{fig:rhae}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=0.98\linewidth]{figures/levels_safety.pdf}
+\caption{Per game: (a) levels completed and (b) terminal \texttt{GAME\_OVER}s, LUCID vs random. LUCID (budget $300$) explores more aggressively and so meets more hazards than the passive random agent (budget $200$); its shield ensures each is met at a distinct state.}\label{fig:levels}\end{figure}
+\paragraph{Interpretability.} LUCID's entire world model is human-readable. On \texttt{AR25} it learned, purely by interacting, which actions move the avatar and by how much:
+\begin{lstlisting}
+ACTION1: change_rate=0.99  displacement=[-4, 0]  game_overs=3
+ACTION2: change_rate=1.00  displacement=[4, 0]  game_overs=1
+ACTION3: change_rate=1.00  displacement=None  game_overs=0
+ACTION4: change_rate=1.00  displacement=None  game_overs=0
+ACTION5: change_rate=0.00  displacement=None  game_overs=0
+ACTION6: change_rate=0.00  displacement=None  game_overs=0
+\end{lstlisting}
+Every action is justified and logged; the trace at the moment \texttt{LP85} cleared a level:
+\begin{lstlisting}
+step  22 ACTION6 @(29, 7) [curiosity-click] -> changed 288 cells
+step  23 ACTION6 @(29, 7) [curiosity-click] -> changed 288 cells
+step  24 ACTION6 @(29, 7) [curiosity-click] -> changed 288 cells
+step  25 ACTION6 @(29, 7) [curiosity-click] -> LEVEL UP -> 1 (recorded as key move)
+\end{lstlisting}

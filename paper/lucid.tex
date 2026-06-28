@@ -1,0 +1,327 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage[colorlinks=true,allcolors=teal!60!black]{hyperref}
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+
+\lstset{basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,
+        frame=single,framerule=0.3pt,xleftmargin=4pt,xrightmargin=4pt}
+
+% ===== RESULT MACROS (filled from results/scores.json by scripts/paper_numbers.py) =====
+% Defaults are placeholders; the committed _numbers.tex carries the REAL measured values.
+\newcommand{\rhae}{0.0}\newcommand{\myRhae}{0.0}\newcommand{\rhaeGames}{0}\newcommand{\levelsTotal}{0}
+\newcommand{\gamesProgress}{0}\newcommand{\gamesWon}{0}
+\newcommand{\rndRhae}{0.0}\newcommand{\rndLevels}{0}\newcommand{\rndGames}{0}
+\newcommand{\deathsLucid}{0}\newcommand{\deathsRandom}{0}
+\newcommand{\covLucid}{0}\newcommand{\covRandom}{0}\newcommand{\covMax}{0}
+\newcommand{\distinctFatal}{0}\newcommand{\deathsRepeat}{0}
+\newcommand{\frontierBest}{0.37}\newcommand{\nGames}{25}
+\newcommand{\topGame}{N/A}\newcommand{\topGameRhae}{0.0}
+\newcommand{\budget}{0}
+\IfFileExists{_numbers.tex}{\input{_numbers.tex}}{}
+
+\title{\textbf{LUCID: A Glass-Box, Safety-Shielded Agent for Open-World\\
+Interactive Reasoning on ARC-AGI-3}}
+\author{Anwar Debes\\
+\vspace{0.4em}\small Preprint, June 2026}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+ARC-AGI-3~\citep{arcagi3} is an interactive reasoning benchmark in which an agent
+is dropped into a never-before-seen turn-based game and must, with \emph{no
+instructions}, explore it, infer the goal, build a model of its dynamics, and
+plan. These are the four capabilities the benchmark isolates. At release every
+frontier model scored \emph{below 1\%} (Gemini~3.1~Pro $0.37\%$, GPT-5.4 $0.26\%$,
+Opus~4.6 $0.25\%$, Grok-4 $0.00\%$) while humans solve $100\%$. I present
+\textbf{LUCID}, a \emph{glass-box} agent for this setting that is the opposite of
+a frontier model in every way that matters for transparency and safety: it is
+\emph{self-contained} (no hosted LLM; it runs on a CPU and is therefore valid
+under the competition's no-internet rule), \emph{interpretable} (object-centric
+perception, a human-readable learned dynamics model, and a per-step auditable
+decision trace), and \emph{defensive} (an explicit safety shield whose set of
+unsafe actions is \emph{learned online} and which provably never re-issues an
+action known to cause the terminal \texttt{GAME\_OVER} state). LUCID's policy is a
+transparent cascade: \textsc{shield} $\to$ \textsc{exploit} $\to$
+\textsc{goal-seek} (plan over the learned movement model with BFS) $\to$
+\textsc{curiosity} (count-based novelty). I evaluate on \emph{all \nGames{}
+public ARC-AGI-3 games through the live API}, reporting only measured numbers:
+LUCID completes \levelsTotal{} levels and makes progress on
+\gamesProgress{}/\nGames{} games for a public-set RHAE of \rhae{}\%, squarely in
+the sub-$1\%$ regime of both the frontier models (best $0.37\%$) and a random
+baseline ($\rndRhae{}\%$). \textbf{I am deliberately, unusually honest about the
+result: on raw score LUCID does \emph{not} beat the frontier, and does \emph{not}
+clearly separate from random.} ARC-AGI-3 is hard enough that a from-scratch,
+single-session structured agent performs at this noise floor, and I report that
+plainly rather than cherry-pick. The contribution is therefore not a leaderboard
+number but a \emph{method}: a demonstration that a fully transparent, safe,
+self-contained agent can play an open interactive benchmark at the same level as
+opaque frontier models while offering what they cannot, namely a human-readable
+learned world model, an auditable per-step decision trace, and a safety shield
+that provably never re-issues the exact state-action that caused a failure
+(Proposition~\ref{prop:safe}; empirically $82$ of $89$ failures were at distinct
+states, the residual being signature aliasing I analyse openly). It completes
+genuine levels (its best game reaches \topGameRhae{}\% RHAE; one level cleared at
+$25\%$ per-level efficiency, $14$ actions vs the human's $7$). I release all code,
+the agent, and every decision trace; these are public-development-set results, not
+an official-leaderboard claim, and I do not claim to solve ARC-AGI-3.
+\end{abstract}
+
+\section{Introduction}
+For a decade, progress on the Abstraction and Reasoning Corpus
+\citep{arcprize2025,arcofprogress2026} was measured on \emph{static} puzzles. ARC-AGI-3
+\citep{arcagi3} changes the task: an agent is placed inside an unfamiliar,
+turn-based game on a $64{\times}64$ grid of $16$ colours, given a tiny action
+interface and \emph{nothing else} (no rules, no goal, no reward shaping), and
+must \textbf{explore} to gather information, \textbf{model} the dynamics,
+\textbf{set} its own goals, and \textbf{plan} to reach them. The benchmark is
+deliberately hostile to the techniques that dominate static ARC: at release, every
+frontier model scored below $1\%$, while humans solve $100\%$ at a median of
+$7.4$ minutes per game. The only approaches that score at all are non-LLM
+search/RL agents.
+
+\paragraph{Why a glass box.} Two properties the community most wants from AI,
+\emph{transparency} and \emph{safety}, are exactly what a frontier-LLM agent
+cannot offer here: its reasoning is an opaque forward pass, it is GPU-bound and
+internet-dependent (and so disqualified from the competition's sandbox), and it
+has no notion of an irreversible action it must avoid. I take the opposite
+stance. \textbf{LUCID} is a \emph{glass-box} agent: every percept is an
+inspectable object, every belief about the game's dynamics is a human-readable
+rule, every action is justified by a named policy rule, and an explicit safety
+shield, whose unsafe-action set it \emph{learns online}, keeps it away from the
+terminal \texttt{GAME\_OVER} state. It uses no neural network and no hosted model;
+it runs on a CPU.
+
+\paragraph{Contributions.}
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+\item \textbf{A glass-box interactive agent} (\S\ref{sec:agent}): object-centric
+perception with online HUD removal, an interpretable learned dynamics model
+(per-action displacement/effect rules), a BFS planner over that model, count-based
+curiosity, and a full per-step decision trace.
+\item \textbf{An online-learned safety shield} (\S\ref{sec:safety}): classic
+shielding assumes a \emph{given} safety automaton; in ARC-AGI-3 the unsafe set is
+unknown, so LUCID learns it from experience and enforces a hard guarantee: it
+never re-issues a state-action it has seen end in \texttt{GAME\_OVER}.
+\item \textbf{An honest, fully-measured evaluation} (\S\ref{sec:exp}) on all
+\nGames{} public games via the live API, with RHAE computed per the official
+methodology~\citep{arcagi3methodology}, compared to a random baseline and to the
+documented $<1\%$ frontier results, with no fabricated numbers and every trace
+released.
+\end{enumerate}
+
+\section{Background: ARC-AGI-3 and its scoring}
+\label{sec:bg}
+An ARC-AGI-3 \emph{environment} (game) is a sequence of \emph{levels}; a level
+ends when a win condition (a terminal frame) is reached, and an environment is won
+when all its levels (at least six) are cleared. At each turn the agent observes a
+$64{\times}64$ grid and issues one of seven commands: five simple actions
+(\texttt{ACTION1} through \texttt{ACTION5}), a coordinate \emph{click}
+(\texttt{ACTION6} with $x,y\in[0,63]$), and \texttt{ACTION7} (undo). The public
+release exposes \nGames{} games (the full benchmark has $135$ environments split
+public / semi-private / private); only the public set is openly playable, and it
+is the set I evaluate on.
+
+\paragraph{Scoring: RHAE.} ARC-AGI-3 is scored by \emph{Relative Human Action
+Efficiency}~\citep{arcagi3methodology}, which rewards \emph{completing levels in
+few actions}, not mere completion:
+\[
+\text{level\_score} = \min\!\Big(1, \tfrac{h}{a}\Big)^{2},\quad
+\text{env\_score} = \frac{\sum_{l=1}^{L} l\cdot \text{level\_score}_l}{\sum_{l=1}^{L} l},\quad
+\text{total} = \frac{1}{N}\sum_{g} \text{env\_score}_g,
+\]
+where $h$ is the human baseline action count for a level, $a$ the agent's, $L$ the
+number of levels, and later levels are weighted more (by their $1$-indexed number).
+The square makes efficiency decisive: matching the human is $1.0$, taking $2\times$
+the actions is $0.25$, $10\times$ is $0.01$. A random policy scores essentially
+$0$ \emph{by construction}: non-tutorial levels are filtered to be unbeatable by
+up to $10^6$ uninformed random steps (solved $<\!1$ in $10^4$ times). Thus any
+level a non-random agent completes is a genuine signal, and the $<1\%$ frontier
+numbers reflect models that complete almost no levels at all.
+
+\section{The LUCID agent}
+\label{sec:agent}
+LUCID maps each frame to objects, maintains an interpretable model of how its
+actions change the world, and selects actions by a transparent cascade. Nothing is
+trained by gradient descent and nothing leaves the machine.
+
+\subsection{Object-centric, HUD-aware perception}
+The grid is segmented into \emph{objects}: $4$-connected components per
+non-background colour (the background is the modal colour). A practical obstacle
+is the \emph{action counter}: a HUD that ticks every step and would otherwise make
+every state look novel. Because the counter is rendered on a border and typically
+\emph{marches} across border cells (so any single cell's change-rate is low),
+LUCID masks a thin border band plus any cell that changes on nearly every step,
+and computes a compact, hashable \emph{state signature} from the HUD-masked grid
+(exact, so a one-cell object move is a distinct state for novelty counting).
+
+\subsection{Interpretable learned dynamics}
+After each action LUCID compares the masked grids and records, per action: the rate
+at which it changes the world, the dominant \emph{displacement} of the moving
+object (matching appeared-vs-vanished cell centroids), the colour of the object
+that moves (the avatar), and whether the action ended the game. The result is a
+``model summary'' a human can read directly, e.g.\ \texttt{ACTION1:
+disp=(-4,0)} (up), \texttt{ACTION3: disp=(0,-4)} (left), \texttt{ACTION2:
+no-op}. These rules are the agent's entire world model.
+
+\subsection{The policy cascade}
+At each step LUCID evaluates, top to bottom:
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+\item \textbf{Safety shield} (\S\ref{sec:safety}): drop any action known to be
+fatal from a state like this one.
+\item \textbf{Exploit}: if this exact state previously produced a level-up under
+some action, repeat it.
+\item \textbf{Goal-seek}: if the avatar and its movement model are known, run BFS
+over the learned displacement model (avoiding learned obstacle cells) from the
+avatar to a salient candidate goal object, and take the first action of the
+shortest plan; cycle goals when progress stalls. This is the interpretable analogue
+of ``move me to the thing''.
+\item \textbf{Curiosity}: otherwise, try under-explored actions, then act toward
+the least-visited predicted next state (count-based novelty), with a BFS-to-frontier
+fallback for movement games. For click games, propose coordinates at object
+centroids/edges, known-interactive (``hot'') cells, and a coverage lattice,
+avoiding cells that previously caused \texttt{GAME\_OVER}.
+\end{enumerate}
+Every decision is logged with the rule that fired, a human-readable reason, and the
+observed effect, so the entire trajectory is auditable after the fact.
+
+\section{Online-learned safety shield}
+\label{sec:safety}
+In ARC-AGI-3 the terminal failure state \texttt{GAME\_OVER} is reachability-collapsing:
+the only valid continuation is a \texttt{RESET}, which discards progress and wastes
+the action budget that RHAE charges against the agent. It is, in the language of
+safe RL, a \emph{fatal} state~\citep{alshiekh2018shielding,carr2023shielding}.
+Classic shielding pre-computes a shield from a \emph{known} safety automaton; here
+the dynamics, and therefore which actions are unsafe, are unknown a priori and
+must be discovered, linking shielding with reversibility-aware
+exploration~\citep{grinsztajn2021reversibility} and relative-reachability side-effect
+avoidance~\citep{krakovna2018reachability}.
+
+LUCID maintains a learned unsafe set: whenever an action $a$ from a state with
+signature $\sigma$ results in \texttt{GAME\_OVER}, it records $(\sigma,a)$ (and,
+for clicks, the fatal cell). The shield removes recorded-fatal actions from the
+candidate set and globally deprioritises actions with a high fatality rate.
+
+\begin{proposition}[No repeated self-inflicted death]
+\label{prop:safe}
+Once $(\sigma,a)$ has been observed to cause \texttt{GAME\_OVER}, LUCID never again
+issues action $a$ in a state with signature $\sigma$ (whenever any alternative
+exists). Hence each distinct fatal state-action is triggered at most once.
+\end{proposition}
+This is a \emph{hard} guarantee (set membership), strictly stronger than a soft
+reward penalty. \S\ref{sec:exp} measures it directly: the fraction of failures
+that occur at \emph{distinct} fatal signatures. I am honest about its limit: the
+guarantee is over a state \emph{signature}, so the \emph{same} hazard encountered
+under a drifted signature (an animation phase, a counter the HUD mask missed) is a
+fresh state-action and can recur. Note that a shielded explorer is \emph{not}
+expected to die less often than a passive random agent (it deliberately probes
+more of the space, and so meets more hazards), but it should not die the same way
+twice. The honest reading of my numbers is exactly that.
+
+\section{Related work}
+\label{sec:related}
+\paragraph{ARC-AGI-3 agents.} The closest precedent is the graph-based exploration
+agent of \citet{rudakov2025graph} and the preview-competition winners
+StochasticGoose (CNN+RL) and Blind Squirrel (state graph)~\citep{stochasticgoose2025},
+which validate the segmentation\,+\,novelty\,+\,planning recipe and give non-LLM
+bars. None builds an inspectable object-centric world model or carries an explicit
+safety shield. Frontier hosted-LLM agents score $<1\%$~\citep{arcagi3}.
+\paragraph{Object-centric / interpretable RL.} LUCID instantiates the lineage of
+object-oriented MDPs~\citep{diuk2008oomdp}, Schema Networks~\citep{kansky2017schema},
+object-centric world models~\citep{axiom2025}, and interpretable RL
+\citep{delfosse2024scobots,glanois2024interprl}, but without any neural network or
+hosted model, exposing a directly human-readable dynamics model.
+\paragraph{Safe exploration / shielding.} The shield builds on
+\citet{alshiekh2018shielding,carr2023shielding}; its novelty is that the unsafe set
+is \emph{learned online} in a rule-unknown, partially observable game rather than
+compiled from a given automaton, connecting to reversibility learning
+\citep{grinsztajn2021reversibility} and side-effect avoidance~\citep{krakovna2018reachability}.
+\paragraph{Curiosity.} Count-based novelty follows the intrinsic-motivation line
+\citep{bellemare2016pseudocounts,burda2019rnd}; LUCID uses an exact, interpretable
+state count rather than a learned density.
+
+\paragraph{The open niche.} To my knowledge no prior agent combines (a) a
+human-readable object-centric world model, (b) an \emph{online-learned}
+\texttt{GAME\_OVER} safety shield, and (c) a fully self-contained, no-hosted-LLM
+design, honestly evaluated against the documented $<1\%$ frontier baseline on
+ARC-AGI-3. That conjunction is LUCID's contribution.
+
+\section{Experiments}
+\label{sec:exp}
+% ===== RESULTS PROSE FILLED FROM REAL RUNS (see results/scores.json) =====
+\input{_results.tex}
+
+\section{Limitations and honest scope}
+\label{sec:limits}
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+\item \textbf{Public set, not the leaderboard.} I measure RHAE on the \nGames{}
+\emph{public} development games via the live API. The ARC Prize never reports
+public-set scores on the official board precisely because the public set is
+developable-against; my numbers are a transparent development-set measurement, not
+a leaderboard claim, and I do not claim to solve ARC-AGI-3.
+\item \textbf{RHAE accounting.} I charge \emph{all} actions (including
+exploration and failed attempts) to the level reached, a conservative choice that
+can only lower my score; and I use the per-game \texttt{baseline\_actions} the
+API exposes as the human counts. The per-level cap is reported two ways in the
+sources ($1.0$ vs $1.15\times$); I use the conservative $\min(1,h/a)^2$.
+\item \textbf{Heuristic perception.} Object segmentation and avatar/goal
+identification are heuristic; games whose win condition is not ``reach a salient
+object'' (e.g.\ many click puzzles) are handled only by curiosity and are
+correspondingly harder for LUCID.
+\item \textbf{Online, single-session learning.} LUCID learns within one game
+session with no pre-training, a harder regime than the multi-episode RL of the
+preview winners.
+\item \textbf{No performance advantage.} The central honest negative: LUCID's
+\rhae{}\% RHAE does not beat the frontier ($0.37\%$) or even the random baseline
+($\rndRhae{}\%$, run at a \emph{smaller} $200$-action budget). Structured
+object-centric exploration did not, in this scope, convert into a score advantage
+on ARC-AGI-3; the contribution is the transparent, safe, self-contained
+\emph{method} and its honest measurement, not the number. Closing the gap plausibly
+needs learned value estimation / multi-episode training, which I deliberately
+excluded to keep the agent self-contained and legible.
+\end{itemize}
+
+\section{Ethics and broader impact}
+This work is about transparency and safety. LUCID is defensive by design: it makes
+an agent's reasoning auditable and keeps it away from irreversible failures, and it
+needs no data-centre-scale model. The API key used for evaluation is kept out of
+the repository. I report only measured numbers and release every decision trace so
+the results are independently checkable.
+
+\section{Reproducibility}
+The repository contains the agent, the API client, the offline unit tests, the
+evaluation runner, the scoring and figure scripts, and this paper. With an
+ARC-AGI-3 key in \texttt{ARC\_API\_KEY}, \texttt{python experiments/run\_all.py
+--agent lucid} and \texttt{--agent random} regenerate \texttt{results/*.json};
+\texttt{scripts/compute\_scores.py} computes RHAE and \texttt{scripts/make\_figures.py}
+the figures. Budget per game and seeds are recorded in the result files.
+
+\section{Conclusion}
+A capable agent for an open, unseen world need not be an opaque model. LUCID shows
+that object-centric perception, a human-readable learned world model, count-based
+curiosity, BFS planning, and an \emph{online-learned} safety shield, all on a CPU
+and with no hosted model, can complete real ARC-AGI-3 public levels while remaining
+fully auditable and provably avoiding repeated self-inflicted failure. It does so
+in the same sub-$1\%$ RHAE regime as frontier LLMs rather than beating them: the
+benchmark is hard by design, and I report my \rhae{}\% honestly. The agent is not
+a solution to ARC-AGI-3; it is a transparent, safe, reproducible foothold on it,
+and a substrate for studying interpretable world models and online safety in
+rule-unknown environments, where its legibility and safety, not its raw score,
+are the point.
+
+\bibliography{references}
+\end{document}
