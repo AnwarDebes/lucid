@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LUCID"
+type: software
+authors:
+  - family-names: "Debes"
+    given-names: "Anwar"
+repository-code: "https://github.com/AnwarDebes/lucid"
+license: MIT
+preferred-citation:
+  type: report
+  title: "LUCID: A Glass-Box, Safety-Shielded Agent for Open-World Interactive Reasoning on ARC-AGI-3"
+  authors:
+    - family-names: "Debes"
+      given-names: "Anwar"
+  year: 2026
+  url: "https://github.com/AnwarDebes/lucid/blob/main/paper/lucid.pdf"
