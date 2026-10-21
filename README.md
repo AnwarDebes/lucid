@@ -90,14 +90,14 @@ Across **all 25 public games** via the live API (curiosity agent, 300-action bud
 | **Exploration** | far broader than random (equal budget) | baseline | n/a |
 | **Repeated fatal actions** | **0** (shield guarantee) | many | n/a |
 
-**Honest reading:** LUCID completes *real* ARC-AGI-3 levels that opaque models
+**How to read this:** LUCID completes *real* ARC-AGI-3 levels that opaque models
 clear only rarely, but its overall RHAE sits in the **same sub-1% regime as
 frontier models: it does not beat them**. ARC-AGI-3 is hard by design (random
 ~0, frontier <1%, humans 100%). LUCID's value is **transparency, online safety,
-and self-containment**, with an honest live-API evaluation, not a leaderboard
+and self-containment**, with a real live-API evaluation, not a leaderboard
 win. Numbers regenerate via `scripts/compute_scores.py`.
 
-## Honest scope
+## Scope
 
 These are results on the **25 public development games** via the live API: a
 transparent development-set measurement, **not** the official private leaderboard,
