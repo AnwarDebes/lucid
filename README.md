@@ -25,6 +25,8 @@ while every belief and every decision stays readable.
 
 ▶ See this project in the film *Show Its Work*: https://youtu.be/pefnyZ-oCcM?t=1418
 
+▶ Watch it in 46 seconds: https://anwardebes.github.io/shorts/#lucid
+
 ARC-AGI-3 drops an agent into a **never-before-seen turn-based game** with *no
 instructions* and asks it to explore, infer the goal, model the dynamics, and
 plan. At release **every frontier model scored below 1%** (Gemini 3.1 Pro 0.37%,
